@@ -1,0 +1,1 @@
+Rozkazów arytmetycznych w HPA jest 5 i odpowiadają one podstawowym operacjom arytmetycznym,
