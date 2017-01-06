@@ -1,0 +1,1 @@
+Witamy na wiki poświęconej językowi HPA (Homenda's Pseudo Assembler) i programowi HPAStudio
