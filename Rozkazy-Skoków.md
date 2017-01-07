@@ -14,3 +14,18 @@ W rejestrze stanu programu przechowywane są dwa bity zawierające informacje o 
 * `JP <etykieta>` skok do etykiety, gdy rejestr stanu programu pokazuje P  
 * `JZ <etykieta>` skok do etykiety, gdy rejestr stanu programu pokazuje Z  
 * `JN <etykieta>` skok do etykiety, gdy rejestr stanu programu pokazuje N  
+  
+## Etykieta
+  
+Każda instrukcja w języku HPA może zostać poprzedzona etykietą. Etykieta ta będzie potem argumentem dla rozkazu wskazującym mu miejsce docelowe skoku w programie.  
+Etykieta zapisywana jest w ten sposób (UWAGA! występujący tu znak ":" wykracza poza dokumentację HPA)  
+`<etykieta> : <instrukcja>`  
+Np.  
+`DODAJ : AR 2,4`  
+`SKOCZTU : LA 5,K`  
+  
+## Przykłady
+  
+`J SKOCZTU` bezwarunkowy skok do etykiety SKOCZTU  
+`JP GDYDODATNIE` skok do etykiety GDYDODATNIE, jeśli rejestr stanu programu ma wartość P  
+
