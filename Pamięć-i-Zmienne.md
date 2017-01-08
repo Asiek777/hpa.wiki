@@ -1,0 +1,1 @@
+W HPA istniej jeden typ zmiennej **INTEGER**
