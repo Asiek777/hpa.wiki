@@ -12,11 +12,11 @@ UWAGA! występujący tu znak ":" wykracza poza dokumentację HPA
 ## Odwołania do pamięci
 Odwołanie do komórki pamięci może mieć miejsce na dwa sposoby:  
 1. użycie etykiety w przypadku pojedynczych zmiennych. Np:  
-*     `A 2,TAMTALICZBA` lub  
-*     `L 3,INNALICZBA`  
+    *     `A 2,TAMTALICZBA` lub  
+    *     `L 3,INNALICZBA`  
 2. Odwołanie poprzez rejestr. Odwołujemy się do konkretnej komórki przez adres zapisany w rejestrze w formacie n(<numer_rejestru>). Do zawartości rejestru dodawane jest n i dopiera ta liczba jest adresem wykorzystywanym przez program. Np:  
-*     `S 4,0(12)` rejestr 12 ma wartość 1048, więc "0(12)" odwołuje się do komórki o adresie 1048   
-*     `LA 5,8(10)` rejestr 10 ma wartość 1024, więc "8(10)" odwołuje się do komórki o adresie 1032  
+    *     `S 4,0(12)` rejestr 12 ma wartość 1048, więc "0(12)" odwołuje się do komórki o adresie 1048   
+    *     `LA 5,8(10)` rejestr 10 ma wartość 1024, więc "8(10)" odwołuje się do komórki o adresie 1032  
   
 ## Operacje na pamięci
 [Patrz: rozkazy przesłania](https://github.com/Asiek777/hpa/wiki/Rozkazy-Przes%C5%82ania)
