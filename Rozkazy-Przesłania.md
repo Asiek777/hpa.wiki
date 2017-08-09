@@ -8,6 +8,9 @@ Są to:
   
 ## Przykłady
 `L 2,DWA` wczytuje komórkę pamięci DWA do rejestru 2
+
 `LR 5,9` wczytuje wartość rejestru 9 do rejestru 5
+
 `ST 6,0(12)` zapisuje wartość rejestru 6 w komórce pamięci o adresie 0(12)
+
 `LA 3,N` zapisuje adres komórki N w rejestrze 3
